@@ -3,7 +3,7 @@ import flet as ft
 from chromeosurlscraper import ReleaseData
 from flasher import list_drives, flash
 
-CHROMEBOOKS = {"Dell Chromebook 3100": "octopus", "Dell Chromebook 3110": "dedede"}
+CHROMEBOOKS = {"Dell Chromebook 3100": "octopus", "Dell Chromebook 3110": "dedede", "Lenovo Chromebook 500e": "skywalker", "Lenovo Chromebook 300e" : "corsola" ,"Acer Chromebook N15": "Nirva"}
 gb = lambda n: f"{n / 1e9:.1f} GB"
 
 
